@@ -19,5 +19,4 @@ public class Persona {
     public void verInformacion(){
         System.out.println("Nombre: " + nombre + "\nEdad: " + edad);
     }
-
 }
