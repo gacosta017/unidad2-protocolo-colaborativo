@@ -3,13 +3,13 @@ public class Principal {
 
         // Crear un empleado
         
-        Empleado emp = new Empleado("Ariana", 2500);
-        emp.mostrarDetalles();
+        Empleado empleado1 = new Empleado("Ariana", 2500);
+        empleado1.mostrarDetalles();
 
         System.out.println("---------**********---------");
 
         // Crear un gerente
-        Gerente ger = new Gerente("Isabell", 5000, "Recursos Humanos");
-        ger.mostrarDetalles();
+        Gerente gerente1 = new Gerente("Isabell", 5000, "Recursos Humanos");
+        gerente1.mostrarDetalles();
     }
 }
